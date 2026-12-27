@@ -3,12 +3,13 @@
     "id": "979816930101",
     "restype": "watchface",
     "name": "深渊圣咏",
-    "description": "深海主题的《明日方舟》克莱门莎同人动态表盘，适用于小米手环 10 Pro。\n\n- 按当地日出日落时间过渡：白天是水面下的日光，夜里四周沉入深海，人物依然明亮。\n- 白天抬腕时闭眼约一秒后睁开，夜里由睁眼慢慢合上。\n- 显示时间、日期、热量、天气、气温、达标进度、压力、睡眠时长、步数、心率和电量；右侧刻度为秒针，电量不超过 20% 时变红。\n- 支持息屏显示，与亮屏位置一致。\n\n昼夜切换需要手环已同步天气。\n\n免费分享，禁止倒卖。非官方同人作品，《明日方舟》及角色的相关权利归鹰角网络所有，与 AstroBox、小米无关。背景动画由表盘作者提供。",
+    "description": "深海主题的《明日方舟》克莱门莎同人动态表盘，适用于小米手环 10 Pro、小米手环 9 Pro、REDMI Watch 5 和 REDMI Watch 6。\n\n- 按当地日出日落时间过渡：白天是水面下的日光，夜里四周沉入深海，人物依然明亮。\n- 白天抬腕时闭眼约一秒后睁开，夜里由睁眼慢慢合上。\n- 显示时间、日期、热量、天气、气温、达标进度、压力、睡眠时长、步数、心率和电量；右侧刻度为秒针，电量不超过 20% 时变红。\n- 支持息屏显示，与亮屏位置一致。\n\n昼夜切换需要手环已同步天气。\n\n免费分享，禁止倒卖。非官方同人作品，《明日方舟》及角色的相关权利归鹰角网络所有，与 AstroBox、小米无关。背景动画由表盘作者提供。",
     "preview": [
       "media/preview-1-daynight.webp",
       "media/preview-2-aod.png",
       "media/preview-3-motion.webp",
-      "media/preview-4-copyright.png"
+      "media/preview-4-copyright.png",
+      "media/preview-5-watch.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.webp",
@@ -35,6 +36,21 @@
     "xmb10p": {
       "version": "1.0.0",
       "file_name": "downloads/abyssal_hymn.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/abyssal_hymn_band9pro.face",
+      "versionCode": 65536
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/abyssal_hymn_watch.face",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/abyssal_hymn_watch.face",
       "versionCode": 65536
     }
   },
